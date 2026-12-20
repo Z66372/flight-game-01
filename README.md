@@ -38,28 +38,25 @@ Either of these gets you airborne:
 
 ## The three courses
 
-1. **First Post** — a gentle circuit over the home islands. Wide rings,
-   forgiving spacing, and a long final approach to learn the landing on.
-2. **Harbour Hops** — lower and tighter: rings threaded between masts,
-   cranes and rooftops, with the sun in your eyes on the homeward leg.
-3. **The Long Dusk** — the full archipelago at last light. The longest
-   chain of rings, the narrowest gates, and a crosswind on final that
-   makes runway 36 earn its keep.
+1. **Morning Post** — six wide rings and a light breeze: the gentle
+   circuit to learn the aeroplane and the landing on.
+2. **Lantern Run** — nine rings with a real crosswind drifting you off
+   the line between gates.
+3. **Aurora Express** — twelve narrow rings in gusting wind, the full
+   archipelago run before the light goes.
 
-Finish a course to unlock the next; your best scores stay on the
-title screen.
+Pick any course on the title screen; your best score on each is kept
+there between visits.
 
 ## Scoring
 
-- Each ring you thread cleanly is worth points, and consecutive rings
-  without a miss build a streak multiplier — one clipped gate resets it.
-- Passing near a ring's centre earns a precision bonus over merely
-  scraping through its edge.
+- Each ring you thread is worth points, and passing near its centre
+  earns a precision bonus over merely scraping through the edge.
 - The landing is graded too: a soft touchdown on the centreline, at a
-  sensible speed, is worth a healthy chunk of the total, while arriving
-  sideways or far too fast costs you.
-- Time matters, but only a little — a tidy, unhurried run beats a
-  frantic one that misses gates.
+  sensible speed, adds a healthy bonus, while arriving too fast or
+  too hard bounces you and dents the hull.
+- Beating the par time and bringing the aeroplane home undamaged both
+  add their own bonuses to the final tally.
 
 ## What's in the repo
 
